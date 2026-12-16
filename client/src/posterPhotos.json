@@ -1,0 +1,34 @@
+{
+  "marigold": {
+    "title": "honey bee on french marigold flower",
+    "author": "conall..",
+    "license": "BY 2.0",
+    "source": "https://www.flickr.com/photos/16176711@N02/51422220235",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "src": "/photos/poster-marigold.jpg"
+  },
+  "leaf": {
+    "title": "20150627-FFAS-LSC-0071",
+    "author": "USDAgov",
+    "license": "PDM 1.0",
+    "source": "https://www.flickr.com/photos/41284017@N08/19233806515",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "src": "/photos/poster-leaf.jpg"
+  },
+  "beet": {
+    "title": "Beetroot",
+    "author": "Leimenide",
+    "license": "BY 2.0",
+    "source": "https://www.flickr.com/photos/24350382@N07/50982935087",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "src": "/photos/poster-beet.jpg"
+  },
+  "dish": {
+    "title": "Roasted eggplant and butternut curry",
+    "author": "Ruth and Dave",
+    "license": "BY 2.0",
+    "source": "https://www.flickr.com/photos/95142644@N00/493955258",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "src": "/photos/poster-dish.jpg"
+  }
+}

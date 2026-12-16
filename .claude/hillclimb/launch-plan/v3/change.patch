@@ -1,0 +1,19 @@
+--- .claude/hillclimb/launch-plan/v3/golden_set.before.json	2026-12-16 15:04:29
++++ evals/golden_set.json	2026-12-16 15:04:29
+@@ -1,12 +1,12 @@
+ {
+-  "status": "Draft written by Claude from brief.md. Not yet reviewed by the owner.",
++  "status": "Draft written by Claude from brief.md. Owner confirmed on 2026-12-16 that $120-180 applies to the tasting menu only; the rest is not yet reviewed.",
+   "cases": [
+     {"id": "base", "tags": ["basecase"], "idea": "Launch a premium vegetarian restaurant in Manhattan.",
+-     "expect": {"seats": [40, 80], "capital": [1500000, 3500000], "tasting": [120, 220], "three_course": [70, 180]},
++     "expect": {"seats": [40, 80], "capital": [1500000, 3500000], "tasting": [120, 220]},
+      "must": "Premium, fully vegetarian, Manhattan neighborhoods."},
+     {"id": "base-brief", "tags": ["basecase"], "idea": "Launch a premium, fully vegetarian restaurant in Manhattan. Modern seasonal cuisine, full-service dinner with tasting menu and a la carte, 50-60 seats, $120-180 per guest before drinks, wine and cocktail program, startup budget $2.0-3.0M.",
+-     "expect": {"seats": [50, 60], "capital": [2000000, 3000000], "tasting": [120, 180], "three_course": [120, 180]},
+-     "must": "Every constraint in the request: vegetarian, seasonal, dinner, 50-60 seats, $120-180 a guest before drinks, wine and cocktails, $2.0-3.0M budget."},
++     "expect": {"seats": [50, 60], "capital": [2000000, 3000000], "tasting": [120, 180]},
++     "must": "Every constraint in the request: vegetarian, seasonal, dinner, 50-60 seats, tasting menu $120-180 a guest before drinks (that range applies to the tasting menu only, so a la carte spend may be lower), wine and cocktails, $2.0-3.0M budget."},
+     {"id": "vegan-counter", "tags": ["format"], "idea": "A 14-seat fully vegan tasting-menu counter in the East Village, about $190 per guest, startup budget under $900k.",
+      "expect": {"seats": [12, 16], "capital": [200000, 900000], "tasting": [160, 220]},
+      "must": "Every dish is vegan (no dairy, egg or honey). A small counter, East Village or nearby."},

@@ -1,0 +1,7 @@
+{
+  "concepts": [
+    {"id": "garden", "name": "Garden Room", "mood": "Bright, calm, botanical", "wall": "#efe6d8", "floor": "#b9a48a", "seat": "#8fa88f", "accent": "#d9a39a", "wood": "#8a6a4a", "pattern": "lattice", "materials": ["Limewash plaster", "Perforated lattice screen", "White oak", "Sage velvet"], "budget": "$650k-800k"},
+    {"id": "ember", "name": "Ember Hall", "mood": "Warm, intimate, evening", "wall": "#4a2f28", "floor": "#2b1d18", "seat": "#b5652f", "accent": "#e0b15a", "wood": "#6b4430", "pattern": "arches", "materials": ["Terracotta tile", "Arched niches", "Walnut", "Brass"], "budget": "$750k-950k"},
+    {"id": "market", "name": "Market Table", "mood": "Crisp, social, seasonal", "wall": "#dfe6e2", "floor": "#8d8f87", "seat": "#2f5d50", "accent": "#e8c547", "wood": "#c39b6a", "pattern": "slats", "materials": ["Ash slats", "Terrazzo", "Open produce shelving", "Forest leather"], "budget": "$550k-700k"}
+  ]
+}

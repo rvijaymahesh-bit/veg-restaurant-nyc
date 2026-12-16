@@ -1,0 +1,5 @@
+Whole-plan passes: baseline 1/8, v1 4/8, v2 4/8, v3 6/8.
+v3 changed only the price check ($120-180 applies to the tasting menu). Agents are the same as v2, so v3 scores use different grading and part of any change is run-to-run variation (1 run per case).
+Open: tight-budget fails finance and design (55 seats and fit-out leave too little of $600k). Finance on this case failed in baseline, v2 and v3 and passed in v1.
+Open: base-brief marketing fails only because a poster headline or subline is over the length limit.
+The judge has not been calibrated against human grading.

@@ -1,0 +1,9 @@
+id	split	baseline	v1	v2	v3
+base	all	0.000	1.000	1.000	1.000
+base-brief	all	0.000	0.000	0.000	0.000
+vegan-counter	all	0.000	0.000	0.000	1.000
+casual-lunch	all	0.000	0.000	1.000	1.000
+indian-veg	all	1.000	1.000	0.000	1.000
+tight-budget	all	0.000	1.000	0.000	0.000
+real-names	all	0.000	1.000	1.000	1.000
+nut-free	all	0.000	0.000	1.000	1.000

@@ -1,0 +1,20 @@
+{
+  "neighborhoods": [
+    {"id": "flatiron", "name": "Flatiron", "rent_sqft_year": 150, "foot_traffic": 4, "fit": 5, "risk": "High competition for good spaces", "diners": "Office and tech professionals, business dinners"},
+    {"id": "nomad", "name": "NoMad", "rent_sqft_year": 145, "foot_traffic": 4, "fit": 4, "risk": "Hotel dining rooms compete for the same guest", "diners": "Hotel guests, after-work groups"},
+    {"id": "west-village", "name": "West Village", "rent_sqft_year": 170, "foot_traffic": 3, "fit": 5, "risk": "Small spaces, strict community board", "diners": "Affluent residents, date nights"},
+    {"id": "les", "name": "Lower East Side", "rent_sqft_year": 110, "foot_traffic": 3, "fit": 3, "risk": "Younger diners, lower spend per guest", "diners": "Food-curious 25-40 year olds"}
+  ],
+  "competitors": [
+    {"type": "Vegan fine-dining tasting menu", "price": "$200-350", "gap": "Special-occasion only"},
+    {"type": "Vegetable-forward contemporary", "price": "$100-180", "gap": "Also serves meat or fish"},
+    {"type": "Casual upscale vegetarian", "price": "$45-85", "gap": "No beverage program or occasion feel"},
+    {"type": "Premium Indian vegetarian", "price": "$70-120", "gap": "Single cuisine"}
+  ],
+  "segments": [
+    {"name": "Flexitarian food enthusiasts", "share": 40, "need": "Great cooking first, vegetarian second"},
+    {"name": "Committed vegetarians and vegans", "share": 25, "need": "A celebratory room built for them"},
+    {"name": "Business and group hosts", "share": 20, "need": "Inclusive menu that suits every guest"},
+    {"name": "Visitors", "share": 15, "need": "A distinctly New York seasonal meal"}
+  ]
+}

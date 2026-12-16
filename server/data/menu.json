@@ -1,0 +1,16 @@
+{
+  "tasting_price": 165,
+  "tasting_share": 0.55,
+  "beverage_per_cover": 60,
+  "beverage_cost_pct": 0.22,
+  "dishes": [
+    {"id": 1, "name": "Charred Beet Tartare", "course": "starter", "price": 26, "cost": 6.1, "signature": true, "icon": "beet", "description": "Smoked beet, horseradish cream, rye crisp, dill oil.", "dietary": "Vegan option"},
+    {"id": 2, "name": "Burrata & Stone Fruit", "course": "starter", "price": 28, "cost": 7.8, "signature": false, "icon": "peach", "description": "Seasonal fruit, basil, aged balsamic, toasted seeds.", "dietary": "Contains dairy"},
+    {"id": 3, "name": "Saffron Corn Chowder", "course": "starter", "price": 22, "cost": 4.4, "signature": false, "icon": "corn", "description": "Sweet corn, saffron, charred scallion.", "dietary": "Vegan"},
+    {"id": 4, "name": "Maitake Over Embers", "course": "main", "price": 42, "cost": 11.2, "signature": true, "icon": "mushroom", "description": "Whole maitake, black garlic glaze, celery root purée.", "dietary": "Vegan"},
+    {"id": 5, "name": "Ricotta Agnolotti", "course": "main", "price": 36, "cost": 8.3, "signature": false, "icon": "pasta", "description": "Brown butter, sage, preserved lemon.", "dietary": "Contains dairy, gluten, egg"},
+    {"id": 6, "name": "Tamarind Glazed Eggplant", "course": "main", "price": 34, "cost": 7.0, "signature": true, "icon": "eggplant", "description": "Coconut rice, curry leaf, peanut crunch.", "dietary": "Vegan, contains peanut"},
+    {"id": 7, "name": "Dark Chocolate & Miso", "course": "dessert", "price": 18, "cost": 4.2, "signature": false, "icon": "cocoa", "description": "Chocolate cremeux, white miso caramel, cacao nib.", "dietary": "Contains dairy, soy"},
+    {"id": 8, "name": "Cardamom Pear", "course": "dessert", "price": 17, "cost": 3.6, "signature": true, "icon": "pear", "description": "Poached pear, cardamom cream, pistachio.", "dietary": "Contains dairy, tree nuts"}
+  ]
+}

@@ -1,0 +1,24 @@
+--- .claude/hillclimb/launch-plan/v1/agents.before.py	2026-12-16 14:54:33
++++ .claude/hillclimb/launch-plan/v1/agents.py	2026-12-16 14:54:33
+@@ -169,14 +169,17 @@
+     with ThreadPoolExecutor(max_workers=3) as pool:
+         # Wave 1
+         market_job = pool.submit(run_agent, api, "Market Analyst", "Research competition and customer segments.", brief, Market, on_call)
+-        menu_job = pool.submit(run_agent, api, "Executive Chef", "Design the menu and signature dishes.", brief, Menu, on_call)
++        menu_job = pool.submit(run_agent, api, "Executive Chef", "Design the menu and signature dishes. In a vegetarian or vegan kitchen no ingredient may come from slaughter: whenever a dish uses cheese, name it as vegetarian-rennet (or vegan) cheese in the description, and use no cheese that is only made with animal rennet.", brief, Menu, on_call)
+         market, menu = market_job.result(), menu_job.result()
+         # Wave 2 builds on wave 1
+         context = f"{brief}\nMarket findings: {market.model_dump_json()}\nMenu: {menu.model_dump_json()}"
+-        design_job = pool.submit(run_agent, api, "Interior Designer", "Create restaurant design concepts.", context, Design, on_call)
+         money_job = pool.submit(run_agent, api, "Financial Analyst", "Set the operating assumptions used to calculate food cost and break-even in the first listed neighborhood.", context, Assumptions, on_call)
+-        brand_job = pool.submit(run_agent, api, "Marketing lead", "Create the branding and launch campaign.", context, Marketing, on_call)
+-        design, money, brand = design_job.result(), money_job.result(), brand_job.result()
++        money = money_job.result()
++        # The designer needs the budget, so it runs after the Financial Analyst.
++        budget = f"{context}\nStartup capital: ${money.startup_capital:,.0f}. Floor area: {money.sqft} sq ft. Seats: {money.seats}."
++        design_job = pool.submit(run_agent, api, "Interior Designer", "Create restaurant design concepts. Every fit-out estimate, including its upper end, must be at most 60% of the startup capital, leaving the rest for equipment, deposits, pre-opening and working capital.", budget, Design, on_call)
++        brand_job = pool.submit(run_agent, api, "Marketing lead", "Create the branding and launch campaign. Never promise safety or suitability for everyone: no claims that food is allergen-free, safe for allergies, or suits every diet.", context, Marketing, on_call)
++        design, brand = design_job.result(), brand_job.result()
+ 
+     dishes = []
+     for course, items in (("starter", menu.starters), ("main", menu.mains), ("dessert", menu.desserts)):

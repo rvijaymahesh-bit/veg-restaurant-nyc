@@ -1,0 +1,19 @@
+{
+  "input": "Launch a premium vegetarian restaurant in Manhattan.",
+  "name": "Marigold & Root",
+  "seats": 56,
+  "sqft": 2800,
+  "opening": "Q1 2028",
+  "startup_capital": 2500000,
+  "source": "sample",
+  "assumptions": {
+    "turns_low": 1.05,
+    "turns_base": 1.4,
+    "turns_high": 1.65,
+    "nights_per_month": 26,
+    "labor_fixed": 95000,
+    "labor_variable_pct": 0.14,
+    "other_fixed": 22000,
+    "other_pct": 0.12
+  }
+}

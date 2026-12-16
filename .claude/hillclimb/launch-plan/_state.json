@@ -1,0 +1,34 @@
+{
+  "metrics": [
+    {
+      "id": "all_pass",
+      "label": "whole plan",
+      "kind": "binary"
+    },
+    {
+      "id": "market",
+      "label": "market",
+      "kind": "judge"
+    },
+    {
+      "id": "chef",
+      "label": "chef",
+      "kind": "judge"
+    },
+    {
+      "id": "design",
+      "label": "design",
+      "kind": "judge"
+    },
+    {
+      "id": "finance",
+      "label": "finance",
+      "kind": "judge"
+    },
+    {
+      "id": "marketing",
+      "label": "marketing",
+      "kind": "judge"
+    }
+  ]
+}

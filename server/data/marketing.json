@@ -1,0 +1,22 @@
+{
+  "tagline": "The season, at its root.",
+  "voice": "Confident, warm, specific. Talk about ingredients and craft, not about what is missing.",
+  "names": ["Marigold & Root", "Loam House", "Verdure Room", "The Ninth Harvest", "Saffron Field"],
+  "palette": [
+    {"name": "Root", "hex": "#4a2f28"},
+    {"name": "Marigold", "hex": "#e0a12b"},
+    {"name": "Leaf", "hex": "#2f5d50"},
+    {"name": "Cream", "hex": "#f6f0e3"}
+  ],
+  "campaigns": [
+    {"phase": "Tease", "timing": "Weeks -12 to -7", "activity": "Founding-story social series, waitlist page", "budget": 15000},
+    {"phase": "Preview", "timing": "Weeks -6 to -1", "activity": "Press tastings, neighbor supper nights", "budget": 35000},
+    {"phase": "Opening", "timing": "Weeks 1 to 4", "activity": "Launch week menu, PR, creator invitations", "budget": 40000},
+    {"phase": "Sustain", "timing": "Weeks 5 to 13", "activity": "Seasonal menu drop, chef's counter nights", "budget": 30000}
+  ],
+  "posters": [
+    {"headline": "Opening Spring", "sub": "A vegetarian table in Manhattan", "bg": "#4a2f28", "fg": "#f6f0e3", "art": "marigold"},
+    {"headline": "The First Harvest", "sub": "Seven-course seasonal tasting", "bg": "#2f5d50", "fg": "#f6f0e3", "art": "leaf"},
+    {"headline": "Supper With Neighbors", "sub": "Preview nights. Reserve a seat.", "bg": "#e0a12b", "fg": "#2b1d18", "art": "beet"}
+  ]
+}

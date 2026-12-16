@@ -1,0 +1,26 @@
+{
+  "lattice": {
+    "title": "Rustic wooden table with green plants and candles in a warmly lit interior.",
+    "author": "joachim353",
+    "license": "PDM 1.0",
+    "source": "https://www.flickr.com/photos/200871156@N06/55500053022",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "src": "/photos/garden.jpg"
+  },
+  "arches": {
+    "title": "NYLO Plano Legacy LOCL Bar",
+    "author": "VisitPlano",
+    "license": "BY 2.0",
+    "source": "https://www.flickr.com/photos/90124379@N08/15412212115",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "src": "/photos/evening.jpg"
+  },
+  "slats": {
+    "title": "Interior shot of Brooke's Bar and Bistro",
+    "author": "Dudley Council",
+    "license": "BY 2.0",
+    "source": "https://www.flickr.com/photos/48639557@N04/52376690689",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "src": "/photos/social.jpg"
+  }
+}
