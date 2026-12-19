@@ -1,0 +1,65 @@
+PROMPTS USED TO BUILD THE VEGETARIAN RESTAURANT LAUNCH PLANNER
+==============================================================
+Every prompt entered in the Claude Code session, in order and as typed (typos kept).
+API keys were removed and are shown as [API KEY REMOVED].
+
+
+ 1. (sent with a phone screenshot and architecture.html)
+    Now I need to create an application as mentioned in teh application with the mentioned Architecture
+
+ 2. Use the Claude API Key for the call "[API KEY REMOVED]"
+
+ 3. Can you set up Golden set with basecase and set up evals and run the evals for the agents.. and provide a report in HTML
+
+ 4. yes
+    (approved the three agent fixes and the rerun)
+
+ 5. fix the casual café poster contrast and rerun the evals
+
+ 6. $120–180 applies to the tasting menu only; update the check and rerun
+
+ 7. Can you show the app..I would like to demo
+
+ 8. Can you show the Eval reports in HTML
+
+ 9. Can you show me the golden data set
+
+10. Make the UI more visual appeling and Make use of Claude design and create in such away the user should be interactive and show some cues to use it
+
+11. Add some images to the Site.. to make it visually appealing
+
+12. It is still very primetive it design.. can you make it fresh colors..
+
+13. Can you also include some way to show how the Agents are working in animated way and show some traces as well..in the style... interiors use images instead of Drawing..
+
+14. Make the posters also Images..
+
+15. Can you generate a Powerpoint for the Project to explain hte work it has done to develop.. in 5 slides
+
+16. Can you add a Team name with TCS in it.. and add the date as Base camp in it
+
+17. Can you add this to github repo
+
+18. yes, create the private repo and push
+
+19. Can you make this project alone public
+
+20. can you pls update the API key "[API KEY REMOVED]"
+
+21. can u do it
+
+22. Can you use the key provided "[API KEY REMOVED]"
+
+23. can u check again
+
+24. Can you replace the Claude API Key and use the Claude Desktop credentials as API Key
+
+25. I am not able to see the agents Executing.. can you check and try
+
+26. My buddy told you can use the claude chat usage and can continue without buying credits?? can you try that option
+
+27. Can you update the API Key with this and execute "[GROQ API KEY REMOVED]"
+
+28. Can you create new Project with name as Groq_veg_Restarant_NYC and make the key update in the new project and dont make any updates to the old project
+
+29. Can you capture all the prompts entered before into notepad file as Prompts?? and save it in Veg-restaurant-NYC folder and update it in Online Git
